@@ -1,0 +1,21 @@
+pluginManagement {
+    repositories {
+        // 1. 优先：阿里云Google镜像（国内访问3.29.4最快，无需翻墙）
+        maven { url = uri("https://maven.aliyun.com/repository/google/") }
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        // 1. 优先：阿里云Google镜像（国内访问3.29.4最快，无需翻墙）
+        maven { url = uri("https://maven.aliyun.com/repository/google/") }
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "BaseNativeSdk"
+include ':app'
+include ':nativesdk'

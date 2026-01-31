@@ -1,0 +1,44 @@
+syntax = "proto3";
+option java_package = "com.rzm.nativesdk.proto.generated"; // 目标包名（写一次就行）
+option java_outer_classname = "BusinessProto";
+option java_multiple_files = true;
+option optimize_for = LITE_RUNTIME;
+
+// ------------------- ObjectA 业务 -------------------
+message CalculateRequest {
+  int32 a = 1;
+  int32 b = 2;
+  bool is_add = 3;
+}
+
+message CalculateResponse {
+  int32 result = 1;
+}
+
+message DoSomethingRequest {
+  string input = 1;
+}
+
+message DoSomethingResponse {
+  string result = 1;
+}
+
+// ------------------- ObjectB 业务 -------------------
+message GetUserInfoRequest {
+  string user_id = 1;
+}
+
+message UserInfo {
+  string id = 1;
+  string name = 2;
+  int32 age = 3;
+  map<string, string> extra = 4;
+}
+
+message CheckPermissionRequest {
+  string permission = 1;
+}
+
+message CheckPermissionResponse {
+  bool is_allowed = 1;
+}
