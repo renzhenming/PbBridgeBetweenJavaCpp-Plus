@@ -3,8 +3,8 @@ package com.rzm.nativesdk.core;
 import android.util.Log;
 
 import com.google.protobuf.MessageLite;
-import com.rzm.nativesdk.proto.generated.CommonRequest;
-import com.rzm.nativesdk.proto.generated.CommonResponse;
+import com.rzm.nativesdk.proto.CommonRequest;
+import com.rzm.nativesdk.proto.CommonResponse;
 
 public class ProtobufUtils {
     private static final ProtobufUtils INSTANCE = new ProtobufUtils();

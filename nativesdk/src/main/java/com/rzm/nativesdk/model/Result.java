@@ -1,6 +1,6 @@
 package com.rzm.nativesdk.model;
 
-import com.rzm.nativesdk.proto.generated.ErrorCode;
+import com.rzm.nativesdk.proto.ErrorCode;
 
 public class Result<T> {
     private ErrorCode code;

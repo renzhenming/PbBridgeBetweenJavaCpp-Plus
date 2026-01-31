@@ -3,7 +3,7 @@
 
 #include <jni.h>
 #include <string>
-#include "../proto/generated/common.pb.h"
+#include "common.pb.h"
 
 class INativeBase {
 public:

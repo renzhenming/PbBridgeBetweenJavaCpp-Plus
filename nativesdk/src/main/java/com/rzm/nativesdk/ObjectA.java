@@ -3,11 +3,11 @@ package com.rzm.nativesdk;
 import com.rzm.nativesdk.core.JNIBridge;
 import com.rzm.nativesdk.core.ProtobufUtils;
 import com.rzm.nativesdk.model.Result;
-import com.rzm.nativesdk.proto.generated.CalculateRequest;
-import com.rzm.nativesdk.proto.generated.CalculateResponse;
-import com.rzm.nativesdk.proto.generated.CommonRequest;
-import com.rzm.nativesdk.proto.generated.CommonResponse;
-import com.rzm.nativesdk.proto.generated.ErrorCode;
+import com.rzm.nativesdk.proto.CalculateRequest;
+import com.rzm.nativesdk.proto.CalculateResponse;
+import com.rzm.nativesdk.proto.CommonRequest;
+import com.rzm.nativesdk.proto.CommonResponse;
+import com.rzm.nativesdk.proto.ErrorCode;
 
 public class ObjectA implements AutoCloseable {
     private long nativePtr;

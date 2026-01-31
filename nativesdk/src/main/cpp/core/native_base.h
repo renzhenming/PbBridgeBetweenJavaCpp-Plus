@@ -4,7 +4,7 @@
 #include "inative_base.h"
 #include <jni.h>
 #include <string>
-#include "../proto/generated/common.pb.h"
+#include "common.pb.h"
 
 template <typename T>
 class NativeBase : public INativeBase {

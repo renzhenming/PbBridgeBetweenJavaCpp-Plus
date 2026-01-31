@@ -2,7 +2,7 @@
 #define OBJECT_A_H
 
 #include "native_base.h"
-#include "../proto/generated/business.pb.h"
+#include "business.pb.h"
 #include <string>
 
 class ObjectA : public NativeBase<int> {

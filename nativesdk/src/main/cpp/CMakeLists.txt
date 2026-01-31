@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.10.2)
+cmake_minimum_required(VERSION 3.22.1)
 project(nativesdk)
 
 # 基础编译配置
@@ -45,7 +45,7 @@ include_directories(${UTF8_RANGE_SRC_DIR})
 file(GLOB ALL_SRC
         ${CMAKE_CURRENT_SOURCE_DIR}/core/*.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/jni/*.cpp
-        ${CMAKE_CURRENT_SOURCE_DIR}/proto/generated/*.pb.cc
+        ${CMAKE_CURRENT_SOURCE_DIR}/proto/*.pb.cc
 )
 
 # 编译SO
@@ -54,7 +54,7 @@ add_library(nativesdk SHARED ${ALL_SRC})
 # 头文件&编译宏
 target_include_directories(nativesdk PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}
-        ${CMAKE_CURRENT_SOURCE_DIR}/proto/generated
+        ${CMAKE_CURRENT_SOURCE_DIR}/proto
         ${abseil-cpp_SOURCE_DIR}
         ${protobuf_SOURCE_DIR}
         ${UTF8_RANGE_SRC_DIR}

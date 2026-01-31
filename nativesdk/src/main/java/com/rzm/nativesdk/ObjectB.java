@@ -3,11 +3,11 @@ package com.rzm.nativesdk;
 import com.rzm.nativesdk.core.JNIBridge;
 import com.rzm.nativesdk.core.ProtobufUtils;
 import com.rzm.nativesdk.model.Result;
-import com.rzm.nativesdk.proto.generated.CommonRequest;
-import com.rzm.nativesdk.proto.generated.CommonResponse;
-import com.rzm.nativesdk.proto.generated.ErrorCode;
-import com.rzm.nativesdk.proto.generated.GetUserInfoRequest;
-import com.rzm.nativesdk.proto.generated.UserInfo;
+import com.rzm.nativesdk.proto.CommonRequest;
+import com.rzm.nativesdk.proto.CommonResponse;
+import com.rzm.nativesdk.proto.ErrorCode;
+import com.rzm.nativesdk.proto.GetUserInfoRequest;
+import com.rzm.nativesdk.proto.UserInfo;
 
 public class ObjectB implements AutoCloseable {
     private final ProtobufUtils protoUtils = ProtobufUtils.getInstance();

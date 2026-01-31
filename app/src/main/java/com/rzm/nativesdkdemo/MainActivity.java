@@ -8,7 +8,7 @@ import com.rzm.nativesdk.ObjectA;
 import com.rzm.nativesdk.ObjectB;
 import com.rzm.nativesdk.R;
 import com.rzm.nativesdk.model.Result;
-import com.rzm.nativesdk.proto.generated.UserInfo;
+import com.rzm.nativesdk.proto.UserInfo;
 
 public class MainActivity extends AppCompatActivity {
     private TextView tvResult;

@@ -1,6 +1,6 @@
 #include "object_a.h"
-#include "../proto/generated/common.pb.h"
-#include "../proto/generated/business.pb.h"
+#include "common.pb.h"
+#include "business.pb.h"
 #include <stdexcept>
 
 std::string ObjectA::callMethod(const std::string& requestBytes) {
